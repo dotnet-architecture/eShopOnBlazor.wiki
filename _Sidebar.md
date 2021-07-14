@@ -1,4 +1,4 @@
-### eShopOnBlazor
+### eShopOnDapr
 
 - [Home](Home)
 - [Release notes](Release-notes)
