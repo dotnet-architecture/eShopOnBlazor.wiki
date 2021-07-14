@@ -17,4 +17,8 @@
 - Removes orphan images.
 - Updates the indentation of code snippet samples.
 
+*Contributions :*
+
+We’d like to acknowledge and thank the following community members for their valuable contributions !
+
 [@StevenJDH](https://github.com/StevenJDH), [@tstojecki](https://github.com/tstojecki)

@@ -1,3 +1,3 @@
 > **CONTENT**
 
-This page will contain future release details !
+This page will contain future release details.
