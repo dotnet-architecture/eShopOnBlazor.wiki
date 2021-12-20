@@ -4,7 +4,7 @@
 
 *Reference commits :* [7475617](https://github.com/dotnet/docs/pull/27439/commits/7475617c0121971e7456fc2f0cc6d0f654f2ec57), [a227987](https://github.com/dotnet/docs/pull/27439/commits/a2279873903a92e39664042145a6be8a5416699e), [56457d9](https://github.com/dotnet/docs/pull/27439/commits/56457d9d265d7687c9df1775693e49470ed5d5b7), [0d2c8d7](https://github.com/dotnet/docs/pull/27439/commits/0d2c8d7605fb7707c4f833c403b98386837d86b8), [7da65f5](https://github.com/dotnet/docs/pull/27439/commits/7da65f5acf2add6f6c72f7e68081b81f57e10350), [e25944b](https://github.com/dotnet/docs/pull/27439/commits/e25944baaead9729808aaf732e29f6bd73172e39), [657431b](https://github.com/dotnet/docs/pull/27439/commits/657431b81de878e78d7a69d15428c279c39876bd), [3e67580](https://github.com/dotnet/docs/pull/27439/commits/3e6758063efe52fb9c5bfafed4cb0d45fe0066cc), [d588120](https://github.com/dotnet/docs/pull/27440/commits/d588120bbd8b3c0b051c04be080c1da22420af24), [c12aeb1](https://github.com/dotnet/docs/pull/27440/commits/c12aeb1b3c202982444ba36a7a3585e30654b70d), [32fa1a7](https://github.com/dotnet/docs/pull/27440/commits/32fa1a7f962e47d2682f1dea122739ce3be3c604)
 
-- Updates .NET 5 related content in the following pages : 
+- Updates .NET 6 related content in the following pages : 
     - `An introduction to Blazor for ASP.NET Web Forms developers` 
     - `Project structure for Blazor apps`
     - `App startup`
